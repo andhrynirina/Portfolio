@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d'Andry Nirina, étudiant en informatique et développeur junior : compétences, projets et coordonnées.">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Andry Nirina | Développeur junior</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=JetBrains+Mono:wght@400;600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete-site">
+    <nav class="navigation conteneur" aria-label="Navigation principale">
+      <a class="marque" href="index.html">andry<span>.dev</span></a>
+      <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="liens-navigation">Menu</button>
+      <ul class="liens-navigation" id="liens-navigation">
+        <li><a href="index.html" class="actif" aria-current="page">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banniere" id="accueil">
+      <div class="conteneur grille-banniere">
+        <div>
+          <h1>Bonjour, moi c'est Andry Nirina.</h1>
+          <p class="intro-banniere">Étudiant en informatique à l'ISPM, je développe des sites web et des applications, et j'apprends à transformer des idées en outils utiles.</p>
+          <div class="actions">
+            <a class="bouton bouton-principal" href="cv-andry-nirina.pdf" download>Télécharger mon CV</a>
+            <a class="bouton bouton-secondaire" href="projets.html">Voir mes projets</a>
+          </div>
+        </div>
+
+        <div class="visuel-banniere">
+        <span class="pastille pastille-a">Licence 3 · ISPM</span>
+        <span class="pastille pastille-b">En cours : PersoManagement</span>
+        <figure class="editeur" aria-label="Présentation sous forme de code">
+          <div class="barre-editeur">
+            <span class="points"><i></i><i></i><i></i></span>
+            <span class="onglet">andry.js</span>
+          </div>
+          <pre class="code" id="code"><code><span class="numero-ligne">1</span><span class="mot-cle">const</span> developpeur = {
+<span class="numero-ligne">2</span>  nom: <span class="chaine">"Andry Nirina"</span>,
+<span class="numero-ligne">3</span>  role: <span class="chaine">"Développeur junior"</span>,
+<span class="numero-ligne">4</span>  ecole: <span class="chaine">"ISPM, Antananarivo"</span>,
+<span class="numero-ligne">5</span>  stack: [<span class="chaine">"HTML"</span>, <span class="chaine">"CSS"</span>, <span class="chaine">"JavaScript"</span>, <span class="chaine">"Python"</span>],
+<span class="numero-ligne">6</span>  enCours: <span class="chaine">"PersoManagement System"</span>,
+<span class="numero-ligne">7</span>  etat: <span class="chaine">"disponible pour apprendre"</span>
+<span class="numero-ligne">8</span>};<span class="curseur" aria-hidden="true"></span></code></pre>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="explorer">
+      <div class="conteneur">
+        <h2>Explorer le portfolio</h2>
+        <p class="introduction">Chaque rubrique a sa propre page.</p>
+        <div class="liens-rapides">
+          <a class="carte-lien" href="apropos.html"><h3>À propos</h3><p>Mon parcours et ma formation.</p></a>
+          <a class="carte-lien" href="competences.html"><h3>Compétences</h3><p>Langages, outils et bases de données.</p></a>
+          <a class="carte-lien" href="projets.html"><h3>Projets</h3><p>Ce que je construis en ce moment.</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="conteneur">© <span id="annee"></span> Andry Nirina · Portfolio développeur junior</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
