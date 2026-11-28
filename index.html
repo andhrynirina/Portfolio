@@ -35,7 +35,7 @@
           <h1>Bonjour, moi c'est Andry Nirina.</h1>
           <p class="banniere-intro">Étudiant en informatique à l'ISPM, je développe des sites web et des applications, et j'apprends à transformer des idées en outils utiles.</p>
           <div class="actions">
-            <a class="bouton bouton-principal" href="cv-andry-nirina.pdf" download>Télécharger mon CV</a>
+            <a class="bouton bouton-principal" href="Ressource/Doc/CV_RATSIMBAZAFY_Andry_Nirina.pdf" download>Télécharger mon CV</a>
             <a class="bouton bouton-secondaire" href="#projets">Voir mes projets</a>
           </div>
         </div>
@@ -126,10 +126,18 @@
             <div class="etiquettes"><span class="etiquette"><i class="icone-techno" style="--couleur:#3776ab" aria-hidden="true">Py</i>Python</span><span class="etiquette"><i class="icone-techno" style="--couleur:#2e9e46" aria-hidden="true">Qt</i>PySide6</span><span class="etiquette"><i class="icone-techno" style="--couleur:#0f80cc" aria-hidden="true">SQ</i>SQLite</span></div>
             <p class="statut en-cours">En cours de développement</p>
           </article>
-          <article class="projet">
-            <h3>Gestion des élèves</h3>
-            <p>Un projet académique de gestion des élèves, réalisé dans le cadre de mon étude universitaire.</p>
-            <p class="statut">Projet académique</p>
+          <article class="projet projet-large">
+            <div class="projet-texte">
+              <h3>Gestion des élèves</h3>
+              <p>Un projet académique de gestion des élèves, réalisé dans le cadre de mon étude universitaire.</p>
+              <div class="etiquettes"><span class="etiquette"><i class="icone-techno" style="--couleur:#e34f26" aria-hidden="true">H5</i>HTML5</span><span class="etiquette"><i class="icone-techno" style="--couleur:#1572b6" aria-hidden="true">C3</i>CSS3</span><span class="etiquette"><i class="icone-techno" style="--couleur:#f0c808;--couleur-texte:#111" aria-hidden="true">JS</i>JavaScript</span><span class="etiquette"><i class="icone-techno" style="--couleur:#777bb4" aria-hidden="true">Ph</i>PHP</span><span class="etiquette"><i class="icone-techno" style="--couleur:#00758f" aria-hidden="true">My</i>MySQL</span></div>
+              <p class="statut">Projet académique</p>
+              <a class="bouton bouton-secondaire lien-projet" href="https://github.com/andhrynirina/Gestion_eleves" target="_blank" rel="noopener noreferrer"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.1-1.4-.3-2.7-1-3.8.3-1.1.3-2.3 0-3.5 0 0-1 0-3 1.5-2.6-.5-5.4-.5-8 0C6 2 5 2 5 2c-.3 1.2-.3 2.4 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.4.4-.8 1-.9 1.8-.1.5-.1 1-.1 1.7V22"/><path d="M9 18c-4.5 2-5-2-7-2"/></svg>Voir le code sur GitHub</a>
+            </div>
+            <button class="projet-apercu" type="button" data-galerie aria-haspopup="dialog" aria-label="Agrandir les captures d’écran du projet Gestion des élèves">
+              <img src="Ressource/image/gestion-eleves/accueil.png" width="1905" height="950" loading="lazy" alt="Page d’accueil de l’application Gestion des élèves : recherche d’un élève et liste des classes">
+              <span class="projet-apercu-badge">Voir les 8 captures</span>
+            </button>
           </article>
         </div>
       </div>
@@ -169,6 +177,19 @@
   </main>
 
   <footer><div class="conteneur">© <span id="annee"></span> Andry Nirina · Portfolio développeur junior</div></footer>
+
+  <dialog class="visionneuse" id="visionneuse" aria-label="Captures d’écran du projet Gestion des élèves">
+    <button class="visionneuse-bouton visionneuse-fermer" type="button" aria-label="Fermer">&times;</button>
+    <button class="visionneuse-bouton visionneuse-precedent" type="button" aria-label="Capture précédente">&lsaquo;</button>
+    <figure>
+      <img class="visionneuse-image" src="" alt="">
+      <figcaption>
+        <span class="visionneuse-legende"></span>
+        <span class="visionneuse-compteur"></span>
+      </figcaption>
+    </figure>
+    <button class="visionneuse-bouton visionneuse-suivant" type="button" aria-label="Capture suivante">&rsaquo;</button>
+  </dialog>
 
   <script src="js/script.js"></script>
 </body>

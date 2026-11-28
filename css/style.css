@@ -1040,3 +1040,192 @@ body {
     padding-right: .9em;
   }
 }
+
+/* Projet avec captures d’écran */
+.projet-large {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.projet-texte {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.projet-apercu {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--trait);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--doux);
+  box-shadow: var(--ombre);
+  cursor: zoom-in;
+}
+
+.projet-apercu img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .5s cubic-bezier(.2,.7,.2,1);
+}
+
+.projet-apercu:hover img {
+  transform: scale(1.03);
+}
+
+.projet-apercu-badge {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  font: 600 .8rem var(--police-code);
+  color: #fff;
+  background: rgba(15,23,42,.78);
+  backdrop-filter: blur(6px);
+  padding: 7px 14px;
+  border-radius: 999px;
+}
+
+.lien-projet {
+  align-self: flex-start;
+  gap: 10px;
+  margin-top: 6px;
+  padding: 10px 20px;
+  font-size: .92rem;
+}
+
+/* Visionneuse de captures */
+.visionneuse {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+}
+
+.visionneuse[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+.visionneuse::backdrop {
+  background: rgba(15,23,42,.88);
+  backdrop-filter: blur(6px);
+}
+
+.visionneuse figure {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  max-width: min(1200px, 100%);
+}
+
+.visionneuse-image {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100dvh - 130px);
+  margin-inline: auto;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 30px 80px -20px rgba(0,0,0,.6);
+}
+
+.visionneuse figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: .92rem;
+  color: #e2e6f2;
+}
+
+.visionneuse-compteur {
+  font-family: var(--police-code);
+  color: #a3adc2;
+  white-space: nowrap;
+}
+
+.visionneuse-bouton {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 50%;
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.visionneuse-bouton:hover {
+  background: rgba(255,255,255,.24);
+}
+
+.visionneuse-bouton:focus-visible {
+  outline-color: #fff;
+}
+
+.visionneuse-fermer {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+}
+
+@media (max-width: 900px) {
+  .projet-large {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 620px) {
+  .visionneuse[open] {
+    padding: 12px;
+  }
+
+  .visionneuse-image {
+    max-height: calc(100dvh - 190px);
+  }
+
+  .visionneuse-precedent,
+  .visionneuse-suivant {
+    position: absolute;
+    bottom: 18px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .visionneuse-precedent {
+    left: 18px;
+  }
+
+  .visionneuse-suivant {
+    right: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projet-apercu img,
+  .visionneuse-bouton {
+    transition: none;
+  }
+
+  .projet-apercu:hover img {
+    transform: none;
+  }
+}
